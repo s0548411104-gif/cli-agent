@@ -1,0 +1,25 @@
+[project]
+name = "cli-agent"
+version = "0.1.0"
+description = "CLI Agent - Prompt Engineering Assignment"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "certifi>=2025.11.12",
+    "google-generativeai>=0.8.6",
+    "gradio>=5.0.0",
+    "httpx>=0.28.1",
+    "openai>=2.21.0",
+    "python-dotenv>=1.2.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
